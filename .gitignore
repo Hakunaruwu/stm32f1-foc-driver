@@ -1,0 +1,47 @@
+# ============================================================
+# Build outputs (Keil MDK-ARM)
+# ============================================================
+MDK-ARM/FOC_HAL_Driver/*.o
+MDK-ARM/FOC_HAL_Driver/*.d
+MDK-ARM/FOC_HAL_Driver/*.crf
+MDK-ARM/FOC_HAL_Driver/*.axf
+MDK-ARM/FOC_HAL_Driver/*.hex
+MDK-ARM/FOC_HAL_Driver/*.map
+MDK-ARM/FOC_HAL_Driver/*.htm
+MDK-ARM/FOC_HAL_Driver/*.lnp
+MDK-ARM/FOC_HAL_Driver/*.dep
+MDK-ARM/FOC_HAL_Driver/*.iex
+
+# Listing files (disassembly — build artifacts)
+*.lst
+
+# Keil project listings (auto-generated, can rebuild)
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.scvd
+MDK-ARM/JLinkLog.txt
+MDK-ARM/JLinkSettings.ini
+
+# ============================================================
+# AI tooling (local only, not part of the library)
+# ============================================================
+.agents/
+.claude/
+.codex/
+.trellis/
+AGENTS.md
+
+# ============================================================
+# OS junk
+# ============================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ============================================================
+# IDE / Editor
+# ============================================================
+.vscode/
+.idea/
+*.bak
